@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi 👋
+I'm Elena. I`m QA engineer.
 
 <!--
 **elena-razmanova/elena-razmanova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
